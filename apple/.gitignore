@@ -1,0 +1,9 @@
+# Von XcodeGen aus project.yml erzeugt
+/Generated/
+/WatchPTT.xcodeproj/
+
+# Swift Package Manager / Xcode
+/Packages/*/.build/
+/Packages/*/.swiftpm/
+DerivedData/
+xcuserdata/

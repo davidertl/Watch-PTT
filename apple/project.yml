@@ -1,0 +1,210 @@
+# XcodeGen 2.49.x project spec for the Watch-PTT iOS and watchOS apps.
+#
+#   scripts/fetch-libopus.sh      # once, from the repository root
+#   cd apple && xcodegen generate
+#
+# Targets:
+#   WatchPTT         iOS app (com.example.watchptt), embeds the watch app
+#   WatchPTTWatch    single-target watchOS app (com.example.watchptt.watchkitapp),
+#                    runs independently of the iPhone
+#   WatchPTTWidgets  watchOS WidgetKit extension: quick start complication +
+#                    hardware group control (watchOS 26 ControlWidget)
+#
+# Bundle identifiers and the App Group are placeholders and must be replaced
+# before a release. Info.plist and entitlement files are generated into
+# Generated/ (ignored by git); edit them here, not in the generated files.
+name: WatchPTT
+
+options:
+  bundleIdPrefix: com.example
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "26.0"
+    watchOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  xcodeVersion: "26.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    # Explicit: types are nonisolated unless annotated (audio and network
+    # callbacks run off the main thread; see RadioAudioEngine).
+    SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    CODE_SIGN_STYLE: Automatic
+    # Set your team here or in Xcode (Signing & Capabilities).
+    DEVELOPMENT_TEAM: ""
+
+packages:
+  OpusKit:
+    path: Packages/OpusKit
+  WatchPTTKit:
+    path: Packages/WatchPTTKit
+
+targets:
+  WatchPTT:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: iOS
+      - path: Shared/Common
+        group: Shared
+      - path: Shared/Client
+        group: Shared
+    dependencies:
+      - package: WatchPTTKit
+      # Embeds the watch app ("Embed Watch Content").
+      - target: WatchPTTWatch
+    info:
+      path: Generated/iOS/Info.plist
+      properties:
+        CFBundleDisplayName: Watch-PTT
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, de]
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.watchptt
+        PRODUCT_NAME: WatchPTT
+        TARGETED_DEVICE_FAMILY: "1"
+        # iOS/Assets.xcassets (single 1024x1024 icon, opaque).
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+
+  WatchPTTWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Watch
+      - path: Shared/Common
+        group: Shared
+      - path: Shared/Client
+        group: Shared
+      - path: Shared/WatchGroup
+        group: Shared
+    dependencies:
+      - package: OpusKit
+      - package: WatchPTTKit
+      # Embedded as app extension (PlugIns).
+      - target: WatchPTTWidgets
+    info:
+      path: Generated/Watch/Info.plist
+      properties:
+        CFBundleDisplayName: Watch-PTT
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, de]
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: com.example.watchptt
+        WKRunsIndependentlyOfCompanionApp: true
+        # Localized in Watch/Resources/InfoPlist.xcstrings.
+        NSMicrophoneUsageDescription: "Watch-PTT needs the microphone for push-to-talk. Audio is only sent while you transmit (press and hold the talk button or use the hardware group toggle)."
+        # Keeps the radio (audio session, capture, playout) running with the
+        # wrist down / screen off while the radio is on (ARCHITECTURE 4.1).
+        UIBackgroundModes:
+          - audio
+        CFBundleURLTypes:
+          - CFBundleURLName: com.example.watchptt.radio
+            CFBundleURLSchemes:
+              - watchptt
+    entitlements:
+      path: Generated/Watch/WatchPTTWatch.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.example.watchptt
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.watchptt.watchkitapp
+        PRODUCT_NAME: WatchPTTWatch
+        TARGETED_DEVICE_FAMILY: "4"
+        # Watch/Assets.xcassets (single 1024x1024 watchOS icon, opaque).
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  WatchPTTWidgets:
+    type: app-extension
+    platform: watchOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: WatchWidgets
+      - path: Shared/Common
+        group: Shared
+      # The control's intent must be a member of the app and the extension.
+      - path: Shared/WatchGroup
+        group: Shared
+    info:
+      path: Generated/WatchWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: Watch-PTT
+        CFBundleDevelopmentRegion: en
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Generated/WatchWidgets/WatchPTTWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.example.watchptt
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.watchptt.watchkitapp.widgets
+        PRODUCT_NAME: WatchPTTWidgets
+        TARGETED_DEVICE_FAMILY: "4"
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+
+schemes:
+  WatchPTT:
+    build:
+      targets:
+        WatchPTT: all
+        WatchPTTWatch: all
+        WatchPTTWidgets: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - package: WatchPTTKit/WatchPTTKitTests
+        - package: OpusKit/OpusKitTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
+
+  WatchPTTWatch:
+    build:
+      targets:
+        WatchPTTWatch: all
+        WatchPTTWidgets: all
+    run:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

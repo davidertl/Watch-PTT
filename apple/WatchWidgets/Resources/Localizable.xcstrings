@@ -1,0 +1,146 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "HW group": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HW-Gruppe"
+          }
+        }
+      }
+    },
+    "Hardware group PTT": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HW-Gruppe PTT"
+          }
+        }
+      }
+    },
+    "Hardware group transmit": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An HW-Gruppe senden"
+          }
+        }
+      }
+    },
+    "Radio": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funk"
+          }
+        }
+      }
+    },
+    "Radio off": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funk aus"
+          }
+        }
+      }
+    },
+    "Radio on": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funk an"
+          }
+        }
+      }
+    },
+    "Radio on · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funk an · %@"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereit"
+          }
+        }
+      }
+    },
+    "Starts or stops transmitting to the hardware button group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startet oder stoppt das Senden an die Hardware-Tasten-Gruppe."
+          }
+        }
+      }
+    },
+    "Starts the radio with one tap.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startet den Funk mit einem Tippen."
+          }
+        }
+      }
+    },
+    "Starts transmitting to the hardware group; press again to stop (automatic stop after 60 seconds).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startet das Senden an die HW-Gruppe; erneut drücken zum Stoppen (automatischer Stopp nach 60 Sekunden)."
+          }
+        }
+      }
+    },
+    "Tap to turn the radio on": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippen, um den Funk einzuschalten"
+          }
+        }
+      }
+    },
+    "Transmit": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senden"
+          }
+        }
+      }
+    },
+    "Transmitting": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sendet"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,42 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch-PTT"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch-PTT"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "Privacy - Microphone Usage Description",
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch-PTT braucht das Mikrofon für Push-to-Talk. Audio wird nur gesendet, während du sendest (Sprechtaste gedrückt halten oder HW-Gruppen-Umschalter)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch-PTT needs the microphone for push-to-talk. Audio is only sent while you transmit (press and hold the talk button or use the hardware group toggle)."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Funk-Bildschirm -->
+    <string name="radio_power">Funk</string>
+    <string name="radio_on_title">Funk an</string>
+    <string name="status_off">Aus – kein Empfang</string>
+    <string name="status_connecting">Verbinde …</string>
+    <string name="status_reconnecting">Verbindung verloren, neuer Versuch …</string>
+    <string name="status_connected">An – Empfang automatisch</string>
+    <string name="status_on_group">An · Gruppe %1$d</string>
+    <string name="off_replaced">Aus – auf dieser Uhr erneut angemeldet</string>
+    <string name="off_policy">Aus – neue Datenschutzerklärung in der Handy-App akzeptieren</string>
+    <string name="off_protocol">Aus – bitte App aktualisieren</string>
+    <string name="off_auth">Aus – Anmeldung abgelehnt</string>
+    <string name="row_group">Gruppe %1$d</string>
+    <string name="row_group_hint">Halten zum Ändern</string>
+    <string name="row_private">Einzel %1$d</string>
+    <string name="row_private_none">Einzelruf</string>
+    <string name="row_private_hint">Tippen, um eine Nummer einzugeben</string>
+    <string name="private_online">%1$s · erreichbar</string>
+    <string name="private_offline">%1$s · nicht erreichbar</string>
+    <string name="private_unknown">Unbekannte Nummer</string>
+    <plurals name="listeners">
+        <item quantity="one">%1$d Teilnehmer</item>
+        <item quantity="other">%1$d Teilnehmer</item>
+    </plurals>
+    <string name="target_selected">Ausgewählt</string>
+    <string name="action_change_number">Nummer ändern</string>
+    <string name="ptt_hold">Halten zum Sprechen</string>
+    <string name="ptt_transmitting">Sende</string>
+    <string name="ptt_description">Sprechtaste für %1$s</string>
+    <string name="rx_idle">Empfangsbereit</string>
+    <string name="rx_off">Funk einschalten, um zu empfangen</string>
+    <string name="speaker_name">%1$s (%2$d)</string>
+    <string name="source_group">Gruppe %1$d</string>
+    <string name="source_hw_group">HW-Gruppe %1$d</string>
+    <string name="source_private">Einzelruf</string>
+    <string name="notice_radio_off">Funk ist aus</string>
+    <string name="notice_not_connected">Nicht verbunden</string>
+    <string name="notice_no_channel">Kanal noch nicht bereit</string>
+    <string name="notice_no_mic">Mikrofon-Berechtigung fehlt</string>
+    <string name="notice_busy">Sendet bereits</string>
+    <string name="notice_tx_interrupted">Senden unterbrochen</string>
+    <string name="notice_call_failed">Einzelruf an diese Nummer nicht möglich</string>
+    <string name="notice_group_failed">Gruppe nicht verfügbar</string>
+
+    <!-- Nummerneingabe -->
+    <string name="pick_group">Gruppe</string>
+    <string name="pick_private">Einzelruf-Nummer</string>
+    <string name="pick_hw_group">HW-Gruppe</string>
+    <string name="digit_hundreds">Hunderter</string>
+    <string name="digit_tens">Zehner</string>
+    <string name="digit_ones">Einer</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Einstellungen -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="hw_group">HW-Gruppe</string>
+    <string name="hw_group_off">Aus</string>
+    <string name="hw_group_disable">HW-Gruppe ausschalten</string>
+    <string name="hw_group_hint">Wird bei eingeschaltetem Funk immer mitgehört. Multifunktionstaste halten, um in diese Gruppe zu sprechen.</string>
+    <string name="hw_group_no_button">Wird bei eingeschaltetem Funk immer mitgehört. Diese Uhr meldet keine Multifunktionstaste zum Sprechen.</string>
+    <string name="volume">Lautstärke</string>
+    <string name="tones">Töne</string>
+    <string name="tones_hint">Signaltöne beim Senden und Empfangen</string>
+    <string name="label_server_url">Server</string>
+    <string name="change_server_title">Server ändern?</string>
+    <string name="change_server_text">Die Uhr wird abgemeldet und muss für %1$s neu verbunden werden.</string>
+    <string name="action_sign_out">Abmelden</string>
+    <string name="sign_out_title">Abmelden?</string>
+    <string name="sign_out_text">Der Funk wird ausgeschaltet und diese Uhr abgemeldet.</string>
+    <string name="version">Version %1$s</string>
+
+    <!-- Einrichtung -->
+    <string name="setup_hint">Auf dem Handy: Watch-PTT › Uhr verbinden.</string>
+    <string name="setup_waiting">Warte auf das Handy …</string>
+    <string name="setup_transfer_failed">Anmeldung fehlgeschlagen: %1$s</string>
+    <string name="pairing_code">Kopplungscode</string>
+    <string name="pairing_code_hint">Ohne gekoppeltes Handy</string>
+    <string name="pairing_instructions">Gib diesen Code in der Handy-App unter „Uhr verbinden“ ein.</string>
+    <string name="pairing_expired">Der Code ist abgelaufen.</string>
+    <string name="action_retry">Neuer Code</string>
+
+    <!-- Dienst und Kachel -->
+    <string name="channel_radio">Funk</string>
+    <string name="action_radio_off">Funk aus</string>
+    <string name="tile_label">Funk</string>
+    <string name="tile_status_on">Funk ist an</string>
+    <string name="tile_status_off">Funk ist aus</string>
+    <string name="tile_radio_on">Funk an</string>
+    <string name="tile_open">Öffnen</string>
+
+    <!-- Fehler -->
+    <string name="error_invalid_server_url">Ungültige Adresse (https://…)</string>
+    <string name="error_invalid_code">Unbekannter oder ungültiger Code</string>
+    <string name="error_code_expired">Code abgelaufen</string>
+    <string name="error_code_used">Code bereits verwendet</string>
+    <string name="error_unauthorized">Anmeldung nicht mehr gültig</string>
+    <string name="error_banned">Konto gesperrt</string>
+    <string name="error_policy_required">Datenschutzerklärung in der Handy-App akzeptieren</string>
+    <string name="error_not_found">Nicht gefunden</string>
+    <string name="error_rate_limited">Zu viele Versuche, bitte warten</string>
+    <string name="error_https_required">Server verlangt HTTPS</string>
+    <string name="error_server">Serverfehler</string>
+    <string name="error_network">Keine Verbindung</string>
+    <string name="error_unknown">Unerwarteter Fehler</string>
+    <string name="error_own_number">Das ist deine eigene Nummer</string>
+</resources>

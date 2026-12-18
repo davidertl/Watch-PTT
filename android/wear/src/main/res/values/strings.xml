@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Watch-PTT</string>
+
+    <!-- Radio screen -->
+    <string name="radio_power">Radio</string>
+    <string name="radio_on_title">Radio on</string>
+    <string name="status_off">Off – nothing is received</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_reconnecting">Connection lost, retrying…</string>
+    <string name="status_connected">On – receiving automatically</string>
+    <string name="status_on_group">On · group %1$d</string>
+    <string name="off_replaced">Off – signed in again elsewhere on this watch</string>
+    <string name="off_policy">Off – accept the new privacy policy in the phone app</string>
+    <string name="off_protocol">Off – please update the app</string>
+    <string name="off_auth">Off – sign-in rejected</string>
+    <string name="row_group">Group %1$d</string>
+    <string name="row_group_hint">Hold to change</string>
+    <string name="row_private">Private %1$d</string>
+    <string name="row_private_none">Private call</string>
+    <string name="row_private_hint">Tap to enter a number</string>
+    <string name="private_online">%1$s · reachable</string>
+    <string name="private_offline">%1$s · not reachable</string>
+    <string name="private_unknown">Unknown number</string>
+    <plurals name="listeners">
+        <item quantity="one">%1$d listener</item>
+        <item quantity="other">%1$d listeners</item>
+    </plurals>
+    <string name="target_selected">Selected</string>
+    <string name="action_change_number">Change number</string>
+    <string name="ptt_hold">Hold to talk</string>
+    <string name="ptt_transmitting">Transmitting</string>
+    <string name="ptt_description">Push to talk to %1$s</string>
+    <string name="rx_idle">Listening</string>
+    <string name="rx_off">Switch the radio on to receive</string>
+    <string name="speaker_name">%1$s (%2$d)</string>
+    <string name="source_group">Group %1$d</string>
+    <string name="source_hw_group">HW group %1$d</string>
+    <string name="source_private">Private call</string>
+    <string name="notice_radio_off">Radio is off</string>
+    <string name="notice_not_connected">Not connected</string>
+    <string name="notice_no_channel">Channel not ready yet</string>
+    <string name="notice_no_mic">Microphone permission missing</string>
+    <string name="notice_busy">Already transmitting</string>
+    <string name="notice_tx_interrupted">Transmission interrupted</string>
+    <string name="notice_call_failed">Private call not possible to this number</string>
+    <string name="notice_group_failed">Group not available</string>
+
+    <!-- Number entry -->
+    <string name="pick_group">Group</string>
+    <string name="pick_private">Private call number</string>
+    <string name="pick_hw_group">HW group</string>
+    <string name="digit_hundreds">Hundreds</string>
+    <string name="digit_tens">Tens</string>
+    <string name="digit_ones">Ones</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="hw_group">HW group</string>
+    <string name="hw_group_off">Off</string>
+    <string name="hw_group_disable">Turn HW group off</string>
+    <string name="hw_group_hint">Always received while the radio is on. Hold the multifunction button to talk to this group.</string>
+    <string name="hw_group_no_button">Always received while the radio is on. This watch reports no multifunction button for talking.</string>
+    <string name="volume">Volume</string>
+    <string name="tones">Tones</string>
+    <string name="tones_hint">Beeps for talk and receive</string>
+    <string name="label_server_url">Server</string>
+    <string name="change_server_title">Change server?</string>
+    <string name="change_server_text">The watch will be signed out and has to be connected again for %1$s.</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="sign_out_title">Sign out?</string>
+    <string name="sign_out_text">The radio is switched off and this watch is signed out.</string>
+    <string name="version">Version %1$s</string>
+
+    <!-- Setup -->
+    <string name="setup_hint">On your phone: Watch-PTT › Connect watch.</string>
+    <string name="setup_waiting">Waiting for the phone…</string>
+    <string name="setup_transfer_failed">Sign-in failed: %1$s</string>
+    <string name="pairing_code">Pairing code</string>
+    <string name="pairing_code_hint">Without a paired phone</string>
+    <string name="pairing_instructions">Enter this code in the phone app under Connect watch.</string>
+    <string name="pairing_expired">The code has expired.</string>
+    <string name="action_retry">New code</string>
+
+    <!-- Service and tile -->
+    <string name="channel_radio">Radio</string>
+    <string name="action_radio_off">Radio off</string>
+    <string name="tile_label">Radio</string>
+    <string name="tile_status_on">Radio is on</string>
+    <string name="tile_status_off">Radio is off</string>
+    <string name="tile_radio_on">Radio on</string>
+    <string name="tile_open">Open</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_server_url">Invalid address (https://…)</string>
+    <string name="error_invalid_code">Unknown or invalid code</string>
+    <string name="error_code_expired">Code expired</string>
+    <string name="error_code_used">Code already used</string>
+    <string name="error_unauthorized">Sign-in no longer valid</string>
+    <string name="error_banned">Account banned</string>
+    <string name="error_policy_required">Accept the privacy policy in the phone app</string>
+    <string name="error_not_found">Not found</string>
+    <string name="error_rate_limited">Too many attempts, please wait</string>
+    <string name="error_https_required">Server requires HTTPS</string>
+    <string name="error_server">Server error</string>
+    <string name="error_network">No connection</string>
+    <string name="error_unknown">Unexpected error</string>
+    <string name="error_own_number">That is your own number</string>
+</resources>

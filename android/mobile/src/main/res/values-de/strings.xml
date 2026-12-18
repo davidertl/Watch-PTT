@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aktionen -->
+    <string name="action_accept">Akzeptieren</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_check">Prüfen</string>
+    <string name="action_confirm_pairing">Uhr verbinden</string>
+    <string name="action_connect">Verbinden</string>
+    <string name="action_continue">Weiter</string>
+    <string name="action_copy">Kopieren</string>
+    <string name="action_create_invite">Einladungscode erstellen</string>
+    <string name="action_delete_account">Konto löschen</string>
+    <string name="action_done">Fertig</string>
+    <string name="action_edit_profile">Profil bearbeiten</string>
+    <string name="action_refresh">Aktualisieren</string>
+    <string name="action_register">Registrieren</string>
+    <string name="action_revoke">Widerrufen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_share">Teilen</string>
+    <string name="action_sign_out">Abmelden</string>
+    <string name="action_transfer">Anmeldung an Uhr senden</string>
+
+    <!-- Ersteinrichtung -->
+    <string name="onboarding_server_title">Server</string>
+    <string name="onboarding_welcome">Willkommen bei Watch-PTT</string>
+    <string name="onboarding_server_hint">Push-to-Talk-Funk für deine Uhr. Gib die Adresse deines Watch-PTT-Servers ein (HTTPS).</string>
+    <string name="onboarding_policy_title">Datenschutzerklärung</string>
+    <string name="onboarding_policy_hint">Bitte lies die Datenschutzerklärung dieses Servers (Version %1$s).</string>
+    <string name="onboarding_policy_accept">Ich habe die Datenschutzerklärung gelesen und akzeptiere sie.</string>
+    <string name="onboarding_register_title">Registrieren</string>
+    <string name="onboarding_register_hint">Gib deinen Einladungscode, deinen Namen und eine freie Rufnummer (100–999) ein. Unter dieser Nummer können dich andere per Einzelruf erreichen.</string>
+    <string name="label_server_url">Server-Adresse</string>
+    <string name="label_invite_code">Einladungscode</string>
+    <string name="label_display_name">Anzeigename</string>
+    <string name="label_call_number">Rufnummer</string>
+    <string name="label_pairing_code">Kopplungscode</string>
+    <string name="hint_display_name">1–32 Zeichen, für andere Teilnehmer sichtbar</string>
+    <string name="hint_call_number">3 Ziffern, 100–999</string>
+    <string name="number_available">Diese Rufnummer ist frei.</string>
+    <string name="number_taken">Diese Rufnummer ist bereits vergeben.</string>
+
+    <!-- Start -->
+    <string name="profile_number">Rufnummer %1$d</string>
+    <string name="profile_role">Rolle: %1$s</string>
+    <string name="home_watch">Uhr verbinden</string>
+    <string name="home_watch_hint">Automatische Übertragung oder Kopplungscode</string>
+    <string name="home_devices">Geräte</string>
+    <string name="home_devices_hint">Angemeldete Handys und Uhren</string>
+    <string name="home_invites">Einladungen</string>
+    <string name="home_invites_hint">Einladungscodes erstellen und verwalten</string>
+    <string name="sign_out_title">Abmelden?</string>
+    <string name="sign_out_text">Dieses Handy wird abgemeldet und sein Zugang widerrufen. Dein Konto und deine Uhren bleiben erhalten.</string>
+    <string name="delete_account_title">Konto löschen?</string>
+    <string name="delete_account_text">Dein Konto, alle Geräte und alle gespeicherten Daten werden auf dem Server endgültig gelöscht. Das kann nicht rückgängig gemacht werden.</string>
+    <string name="policy_update_title">Neue Datenschutzerklärung</string>
+    <string name="policy_update_text">Die Datenschutzerklärung wurde geändert (Version %1$s). Bitte akzeptiere sie, um Watch-PTT weiter zu nutzen.</string>
+
+    <!-- Rollen und Plattformen -->
+    <string name="role_user">Nutzer</string>
+    <string name="role_moderator">Moderator</string>
+    <string name="role_admin">Administrator</string>
+    <string name="platform_ios">iPhone</string>
+    <string name="platform_android">Android-Handy</string>
+    <string name="platform_watchos">Apple Watch</string>
+    <string name="platform_wearos">Wear-OS-Uhr</string>
+    <string name="platform_unknown">Unbekanntes Gerät</string>
+
+    <!-- Geräte -->
+    <string name="devices_title">Geräte</string>
+    <string name="devices_empty">Keine Geräte.</string>
+    <string name="devices_this_device">%1$s (dieses Handy)</string>
+    <string name="devices_created">Angemeldet: %1$s</string>
+    <string name="devices_last_used">Zuletzt genutzt: %1$s</string>
+    <string name="devices_revoke_title">Gerät widerrufen?</string>
+    <string name="devices_revoke_text">Das Gerät wird sofort abgemeldet und muss neu verbunden werden.</string>
+    <string name="devices_revoke_current_text">Das ist das Handy, das du gerade benutzt. Es wird sofort abgemeldet.</string>
+
+    <!-- Einladungen -->
+    <string name="invites_title">Einladungen</string>
+    <string name="invites_create_title">Neuer Einladungscode</string>
+    <string name="invites_role">Rolle des neuen Teilnehmers</string>
+    <string name="invites_hours">Gültig für (Stunden)</string>
+    <string name="invites_hours_hint">1–168 Stunden, Standard 72</string>
+    <string name="invites_note">Notiz (optional)</string>
+    <string name="invites_list_title">Codes</string>
+    <string name="invites_empty">Noch keine Einladungscodes.</string>
+    <string name="invites_row_role_status">%1$s · %2$s</string>
+    <string name="invites_row_expires">Läuft ab: %1$s</string>
+    <string name="invites_row_created_by">Erstellt von %1$s</string>
+    <string name="invites_row_used_by">Eingelöst von %1$s am %2$s</string>
+    <string name="invites_revoke_title">Einladungscode widerrufen?</string>
+    <string name="invites_revoke_text">Der Code kann danach nicht mehr eingelöst werden.</string>
+    <string name="invites_created_title">Einladungscode erstellt</string>
+    <string name="invites_created_hint">Teile diesen Code jetzt. Er wird nur einmal angezeigt.</string>
+    <string name="invites_share_text">Watch-PTT-Einladung\nCode: %1$s\nServer: %2$s\nRolle: %3$s\nGültig bis: %4$s</string>
+    <string name="invite_status_active">aktiv</string>
+    <string name="invite_status_used">eingelöst</string>
+    <string name="invite_status_revoked">widerrufen</string>
+    <string name="invite_status_expired">abgelaufen</string>
+
+    <!-- Uhr -->
+    <string name="watch_title">Uhr verbinden</string>
+    <string name="watch_transfer_title">Automatische Übertragung</string>
+    <string name="watch_transfer_hint">Für eine mit diesem Handy gekoppelte Wear-OS-Uhr, auf der Watch-PTT installiert ist. Die Uhr erhält den Server und einen Einmal-Code und meldet sich selbst an.</string>
+    <string name="watch_searching">Suche nach Uhren …</string>
+    <string name="watch_none_found">Keine erreichbare Uhr mit Watch-PTT gefunden. Installiere die App auf der Uhr und halte sie verbunden.</string>
+    <string name="watch_wearable_unavailable">Die Wear-OS-Dienste sind auf diesem Handy nicht verfügbar. Nutze stattdessen den Kopplungscode.</string>
+    <string name="watch_select_hint">Wähle die Uhr, die angemeldet werden soll. Jede Übertragung meldet eine Uhr an.</string>
+    <string name="watch_transfer_sent">Anmeldung an %1$s gesendet. Die Uhr meldet sich automatisch an.</string>
+    <string name="watch_pairing_title">Kopplungscode</string>
+    <string name="watch_pairing_hint">Funktioniert mit jeder Uhr (auch Apple Watch): Öffne Watch-PTT auf der Uhr, wähle den Kopplungscode und gib die angezeigten 6 Ziffern hier ein.</string>
+    <string name="watch_paired">Uhr „%1$s“ ist verbunden.</string>
+
+    <!-- Fehler -->
+    <string name="error_invalid_server_url">Ungültige Adresse. Verwende https://host (http://localhost nur in Debug-Builds).</string>
+    <string name="error_protocol_mismatch">Dieser Server nutzt eine inkompatible Protokollversion. Bitte App oder Server aktualisieren.</string>
+    <string name="error_code_format">Der Einladungscode hat 12 Zeichen (XXXX-XXXX-XXXX).</string>
+    <string name="error_number_range">Die Rufnummer muss zwischen 100 und 999 liegen.</string>
+    <string name="error_display_name">Der Name muss 1 bis 32 Zeichen lang sein.</string>
+    <string name="error_invite_hours">Die Gültigkeit muss zwischen 1 und 168 Stunden liegen.</string>
+    <string name="error_invite_note">Die Notiz darf höchstens 64 Zeichen haben.</string>
+    <string name="error_pairing_code_format">Der Kopplungscode hat 6 Ziffern.</string>
+    <string name="error_wearable">Die Anmeldung konnte nicht an die Uhr gesendet werden.</string>
+    <string name="error_number_taken">Diese Rufnummer ist bereits vergeben.</string>
+    <string name="error_invalid_code">Unbekannter oder ungültiger Code.</string>
+    <string name="error_code_expired">Dieser Code ist abgelaufen.</string>
+    <string name="error_code_used">Dieser Code wurde bereits verwendet.</string>
+    <string name="error_unauthorized">Deine Anmeldung ist nicht mehr gültig. Bitte registriere dich neu.</string>
+    <string name="error_banned">Dieses Konto wurde gesperrt.</string>
+    <string name="error_forbidden">Das darfst du nicht.</string>
+    <string name="error_policy_required">Bitte akzeptiere zuerst die aktuelle Datenschutzerklärung (auf dem Startbildschirm).</string>
+    <string name="error_not_found">Nicht gefunden.</string>
+    <string name="error_rate_limited">Zu viele Versuche. Bitte warte einige Minuten.</string>
+    <string name="error_https_required">Der Server verlangt HTTPS.</string>
+    <string name="error_bad_request">Ungültige Eingabe.</string>
+    <string name="error_server">Serverfehler. Bitte später erneut versuchen.</string>
+    <string name="error_network">Keine Verbindung zum Server.</string>
+    <string name="error_unknown">Ein unerwarteter Fehler ist aufgetreten.</string>
+</resources>

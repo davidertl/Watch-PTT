@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Watch-PTT</string>
+
+    <!-- Actions -->
+    <string name="action_accept">Accept</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_check">Check</string>
+    <string name="action_confirm_pairing">Connect watch</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_create_invite">Create invitation code</string>
+    <string name="action_delete_account">Delete account</string>
+    <string name="action_done">Done</string>
+    <string name="action_edit_profile">Edit profile</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_register">Register</string>
+    <string name="action_revoke">Revoke</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_transfer">Send sign-in to watch</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_server_title">Server</string>
+    <string name="onboarding_welcome">Welcome to Watch-PTT</string>
+    <string name="onboarding_server_hint">Push-to-talk radio for your watch. Enter the address of your Watch-PTT server (HTTPS).</string>
+    <string name="onboarding_policy_title">Privacy policy</string>
+    <string name="onboarding_policy_hint">Please read the privacy policy of this server (version %1$s).</string>
+    <string name="onboarding_policy_accept">I have read and accept the privacy policy.</string>
+    <string name="onboarding_register_title">Register</string>
+    <string name="onboarding_register_hint">Enter the invitation code you received, your name and a free call number (100–999). Others can call you privately on this number.</string>
+    <string name="label_server_url">Server address</string>
+    <string name="label_invite_code">Invitation code</string>
+    <string name="label_display_name">Display name</string>
+    <string name="label_call_number">Call number</string>
+    <string name="label_pairing_code">Pairing code</string>
+    <string name="hint_display_name">1–32 characters, visible to other participants</string>
+    <string name="hint_call_number">3 digits, 100–999</string>
+    <string name="number_available">This call number is available.</string>
+    <string name="number_taken">This call number is already taken.</string>
+
+    <!-- Home -->
+    <string name="profile_number">Call number %1$d</string>
+    <string name="profile_role">Role: %1$s</string>
+    <string name="home_watch">Connect watch</string>
+    <string name="home_watch_hint">Automatic transfer or pairing code</string>
+    <string name="home_devices">Devices</string>
+    <string name="home_devices_hint">Signed-in phones and watches</string>
+    <string name="home_invites">Invitations</string>
+    <string name="home_invites_hint">Create and manage invitation codes</string>
+    <string name="sign_out_title">Sign out?</string>
+    <string name="sign_out_text">This phone will be signed out and its access revoked. Your account and your watches remain.</string>
+    <string name="delete_account_title">Delete account?</string>
+    <string name="delete_account_text">Your account, all devices and all stored data will be deleted permanently on the server. This cannot be undone.</string>
+    <string name="policy_update_title">Updated privacy policy</string>
+    <string name="policy_update_text">The privacy policy has changed (version %1$s). Please accept it to continue using Watch-PTT.</string>
+
+    <!-- Roles and platforms -->
+    <string name="role_user">User</string>
+    <string name="role_moderator">Moderator</string>
+    <string name="role_admin">Administrator</string>
+    <string name="platform_ios">iPhone</string>
+    <string name="platform_android">Android phone</string>
+    <string name="platform_watchos">Apple Watch</string>
+    <string name="platform_wearos">Wear OS watch</string>
+    <string name="platform_unknown">Unknown device</string>
+
+    <!-- Devices -->
+    <string name="devices_title">Devices</string>
+    <string name="devices_empty">No devices.</string>
+    <string name="devices_this_device">%1$s (this phone)</string>
+    <string name="devices_created">Signed in: %1$s</string>
+    <string name="devices_last_used">Last used: %1$s</string>
+    <string name="devices_revoke_title">Revoke device?</string>
+    <string name="devices_revoke_text">The device will be signed out immediately and has to be connected again.</string>
+    <string name="devices_revoke_current_text">This is the phone you are using. It will be signed out immediately.</string>
+
+    <!-- Invites -->
+    <string name="invites_title">Invitations</string>
+    <string name="invites_create_title">New invitation code</string>
+    <string name="invites_role">Role of the new participant</string>
+    <string name="invites_hours">Valid for (hours)</string>
+    <string name="invites_hours_hint">1–168 hours, default 72</string>
+    <string name="invites_note">Note (optional)</string>
+    <string name="invites_list_title">Codes</string>
+    <string name="invites_empty">No invitation codes yet.</string>
+    <string name="invites_row_role_status">%1$s · %2$s</string>
+    <string name="invites_row_expires">Expires: %1$s</string>
+    <string name="invites_row_created_by">Created by %1$s</string>
+    <string name="invites_row_used_by">Used by %1$s on %2$s</string>
+    <string name="invites_revoke_title">Revoke invitation code?</string>
+    <string name="invites_revoke_text">The code can no longer be used.</string>
+    <string name="invites_created_title">Invitation code created</string>
+    <string name="invites_created_hint">Share this code now. It is shown only once.</string>
+    <string name="invites_share_text">Watch-PTT invitation\nCode: %1$s\nServer: %2$s\nRole: %3$s\nValid until: %4$s</string>
+    <string name="invite_status_active">active</string>
+    <string name="invite_status_used">used</string>
+    <string name="invite_status_revoked">revoked</string>
+    <string name="invite_status_expired">expired</string>
+
+    <!-- Watch -->
+    <string name="watch_title">Connect watch</string>
+    <string name="watch_transfer_title">Automatic transfer</string>
+    <string name="watch_transfer_hint">For a Wear OS watch paired with this phone that has Watch-PTT installed. The watch receives the server and a one-time code and signs itself in.</string>
+    <string name="watch_searching">Searching for watches…</string>
+    <string name="watch_none_found">No reachable watch with Watch-PTT found. Install the app on the watch and keep it connected.</string>
+    <string name="watch_wearable_unavailable">Wear OS services are not available on this phone. Use the pairing code instead.</string>
+    <string name="watch_select_hint">Choose the watch to sign in. Each transfer signs in one watch.</string>
+    <string name="watch_transfer_sent">Sign-in sent to %1$s. The watch signs in automatically.</string>
+    <string name="watch_pairing_title">Pairing code</string>
+    <string name="watch_pairing_hint">Works with every watch (also Apple Watch): open Watch-PTT on the watch, choose the pairing code and enter the 6 digits shown here.</string>
+    <string name="watch_paired">Watch „%1$s“ is connected.</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_server_url">Invalid address. Use https://host (or http://localhost only in debug builds).</string>
+    <string name="error_protocol_mismatch">This server uses an incompatible protocol version. Please update the app or the server.</string>
+    <string name="error_code_format">The invitation code must have 12 characters (XXXX-XXXX-XXXX).</string>
+    <string name="error_number_range">The call number must be between 100 and 999.</string>
+    <string name="error_display_name">The name must have 1 to 32 characters.</string>
+    <string name="error_invite_hours">The validity must be between 1 and 168 hours.</string>
+    <string name="error_invite_note">The note may have at most 64 characters.</string>
+    <string name="error_pairing_code_format">The pairing code has 6 digits.</string>
+    <string name="error_wearable">The sign-in could not be sent to the watch.</string>
+    <string name="error_number_taken">This call number is already taken.</string>
+    <string name="error_invalid_code">Unknown or invalid code.</string>
+    <string name="error_code_expired">This code has expired.</string>
+    <string name="error_code_used">This code has already been used.</string>
+    <string name="error_unauthorized">Your sign-in is no longer valid. Please register again.</string>
+    <string name="error_banned">This account has been banned.</string>
+    <string name="error_forbidden">You are not allowed to do this.</string>
+    <string name="error_policy_required">Please accept the current privacy policy first (on the start screen).</string>
+    <string name="error_not_found">Not found.</string>
+    <string name="error_rate_limited">Too many attempts. Please wait a few minutes.</string>
+    <string name="error_https_required">The server requires HTTPS.</string>
+    <string name="error_bad_request">Invalid input.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_network">No connection to the server.</string>
+    <string name="error_unknown">An unexpected error occurred.</string>
+</resources>

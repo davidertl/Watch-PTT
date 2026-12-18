@@ -1,0 +1,25 @@
+{
+  "name": "watch-ptt-backend",
+  "version": "1.0.0",
+  "description": "Watch-PTT backend: push-to-talk relay for Apple Watch and Wear OS (REST API, WebSocket and HTTPS fallback radio transport, DSGVO module)",
+  "license": "Apache-2.0",
+  "private": true,
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test --test-reporter=spec \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "ws": "^8.23.3"
+  }
+}

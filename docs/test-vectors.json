@@ -1,0 +1,66 @@
+{
+  "description": "Watch-PTT protocol v1 audio frame test vectors (PROTOCOL.md 9.4). AES-256-GCM, AAD = version||kind||keyId||seq. Generated with Node.js crypto.",
+  "keyHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "cases": [
+    {
+      "name": "group_client_to_server",
+      "kind": 1,
+      "channel": 123,
+      "sender": 0,
+      "keyId": 0,
+      "seq": 0,
+      "nonceHex": "a0a1a2a3a4a5a6a7a8a9aaab",
+      "opusHex": "fc0102030405",
+      "headerHex": "0101007b0000000000000000",
+      "aadHex": "01010000000000",
+      "ciphertextHex": "1a197e2e41ce",
+      "tagHex": "fd5d339dca14bf1004a4f880e92bf3bc",
+      "frameHex": "0101007b0000000000000000a0a1a2a3a4a5a6a7a8a9aaab1a197e2e41cefd5d339dca14bf1004a4f880e92bf3bc"
+    },
+    {
+      "name": "group_server_to_client",
+      "kind": 1,
+      "channel": 123,
+      "sender": 456,
+      "keyId": 0,
+      "seq": 0,
+      "nonceHex": "a0a1a2a3a4a5a6a7a8a9aaab",
+      "opusHex": "fc0102030405",
+      "headerHex": "0101007b01c8000000000000",
+      "aadHex": "01010000000000",
+      "ciphertextHex": "1a197e2e41ce",
+      "tagHex": "fd5d339dca14bf1004a4f880e92bf3bc",
+      "frameHex": "0101007b01c8000000000000a0a1a2a3a4a5a6a7a8a9aaab1a197e2e41cefd5d339dca14bf1004a4f880e92bf3bc"
+    },
+    {
+      "name": "private_client_to_server",
+      "kind": 2,
+      "channel": 789,
+      "sender": 0,
+      "keyId": 7,
+      "seq": 4294967295,
+      "nonceHex": "000000000000000000000001",
+      "opusHex": "68656c6c6f206f707573",
+      "headerHex": "0102031500000700ffffffff",
+      "aadHex": "010207ffffffff",
+      "ciphertextHex": "7db3d3902bd45f6e7b5d",
+      "tagHex": "e0fe1dd12f4877ce255a36da6331fcbf",
+      "frameHex": "0102031500000700ffffffff0000000000000000000000017db3d3902bd45f6e7b5de0fe1dd12f4877ce255a36da6331fcbf"
+    },
+    {
+      "name": "private_server_to_client",
+      "kind": 2,
+      "channel": 456,
+      "sender": 456,
+      "keyId": 7,
+      "seq": 4294967295,
+      "nonceHex": "000000000000000000000001",
+      "opusHex": "68656c6c6f206f707573",
+      "headerHex": "010201c801c80700ffffffff",
+      "aadHex": "010207ffffffff",
+      "ciphertextHex": "7db3d3902bd45f6e7b5d",
+      "tagHex": "e0fe1dd12f4877ce255a36da6331fcbf",
+      "frameHex": "010201c801c80700ffffffff0000000000000000000000017db3d3902bd45f6e7b5de0fe1dd12f4877ce255a36da6331fcbf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# libopus-Quellen (scripts/fetch-libopus.sh)
+/third_party/
+/apple/Packages/OpusKit/Sources/COpus/upstream/
+
+# Node
+node_modules/
+server/backend/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+.cxx/
+.externalNativeBuild/
+captures/
+*.jks
+*.keystore
+
+# Apple / Xcode / SwiftPM
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
